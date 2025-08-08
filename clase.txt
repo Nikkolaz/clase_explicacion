@@ -1,5 +1,9 @@
 esta es l preparación de la clase de git 
-esta clase es para  estudiantes
+esta clase es para 5 estudiantes
+Nancy
+Raul
+samuel
+rodrygo
 y para la especialización
 desarrollo de aplicaciones móviles.
 
